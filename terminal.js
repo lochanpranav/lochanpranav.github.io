@@ -52,7 +52,7 @@
   ];
   var EXP = [
     [0, 'Graduate Research Assistant, City of Tulsa Auditor\'s Office through NYU CUSP. Aug to Dec 2025.', 'Analyzed geospatial and demographic data to identify underserved neighborhoods across Tulsa; designed and prototyped the Event Monitor, a mapping tool of community events on 493 geocoded venues (Python, Streamlit, Google Places and Eventbrite APIs, Figma); presented recommendations to city stakeholders.'],
-    [10, 'Graphic Designer (Product and UX Design), Address Masters, Bangalore. Jan to Jun 2024.', '12+ product workflows and 40+ UI screens for an AI-driven analytics dashboard; usability tests with 18 users, task efficiency up 32%; a component library that cut iteration time 25%; 200+ marketing creatives, 1,000+ qualified buyer inquiries.']
+    [10, 'Graphic Designer (Product and UX Design), Address Masters, Bangalore. Jan to Jun 2024.', 'Designed the company website as the only designer, tested it with 18 users, and built a component library with the engineers; task efficiency up 32%; iteration time cut 25%; 200+ marketing creatives, 1,000+ qualified buyer inquiries.']
   ];
   var AVAIL = 'Part-time work now, internships in summer 2027, full-time roles from June 2027.';
   var WHERE = 'Brooklyn, NY (40.68° N, 73.94° W). Studied in Pune, India, worked in Bangalore, and moved to Brooklyn in 2025 for NYU.';
